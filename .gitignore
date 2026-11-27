@@ -1,0 +1,22 @@
+# PyInstaller Build Artifacts
+build/
+dist/
+*.spec
+
+# Baseline, Runtime & Logs
+verify_baseline.json
+test_watch/
+logs/
+*.log
+*.cache
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & OS Files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
