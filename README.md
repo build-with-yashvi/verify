@@ -9,5 +9,5 @@
 ## 🚀 Quick Start
 1. **Clone the Repository:**
    ```bash
-   git clone [https://github.com/code-with-yashvi/verify.git](https://github.com/code-with-yashvi/verify.git)
+   git clone [https://github.com/build-with-yashvi/verify.git](https://github.com/build-with-yashvi/verify.git)
    cd verify
